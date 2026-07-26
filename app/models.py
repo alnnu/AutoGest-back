@@ -16,7 +16,7 @@ class Cliente(models.Model):
         return super().__str__()
 
 
-class veiculo(models.Model):
+class Veiculo(models.Model):
     STATUS_CHOISES = {1: "ativo", 2: "Concluído", 3: "Em Manutenção"}
 
     model = models.TextField()
@@ -35,7 +35,7 @@ class veiculo(models.Model):
         return super().__str__()
 
 
-class servicos(models.Model):
+class Servicos(models.Model):
     STATUS_CHOISES = {1: "concluidos", 2: "em andamento", 3: "pendentes"}
     TYPE_CHOISES = {1: "freio", 2: "motor", 3: "pneus", 4: "eletrica"}
 
